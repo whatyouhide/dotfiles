@@ -9,8 +9,8 @@ DOTFILES="$HOME/dotfiles"
 # an Ansible playbook, clones this repo and runs `setup --profile devbox`).
 PROFILE="mac"
 
-MAC_MODULES=(homebrew zsh bin bat btop ghostty herdr vim sshd claude agents)
-DEVBOX_MODULES=(zsh bin bat btop herdr vim claude agents)
+MAC_MODULES=(homebrew zsh bin bat btop ghostty vim sshd claude agents)
+DEVBOX_MODULES=(zsh bin bat btop vim claude agents)
 
 usage() {
   echo "Usage: setup [--profile mac|devbox]"

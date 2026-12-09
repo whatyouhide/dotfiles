@@ -24,6 +24,15 @@ echo_info "Syncing dotfiles on $HOST"
 
 ssh "$HOST" 'cd ~/dotfiles && git pull --ff-only && ./setup --profile devbox'
 
+# Copy this Mac's herdr-core to the devbox so both run the same version.
+# Its terminals keep running. This needs the host added with `hc machine add`.
+if type hc >/dev/null 2>&1; then
+    echo_info "Updating herdr-core on $HOST"
+    hc machine update "$HOST" || warn "Could not update herdr-core on $HOST (add it with: hc machine add $HOST)"
+else
+    warn "hc is not installed, skipping the herdr-core update"
+fi
+
 gum style "🚀 $HOST is up to date!" \
     --foreground 35 --bold \
     --margin "1 0" --padding "0 1" \
