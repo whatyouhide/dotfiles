@@ -1,4 +1,3 @@
-tap "caarlos0/tap", trusted: true
 tap "charmbracelet/tap", trusted: true
 tap "ellipse-software/tap", trusted: { formulae: ["bast-nightly"] }
 tap "github/gh", trusted: true
@@ -263,7 +262,6 @@ brew "zola"
 # UNIX shell (command interpreter)
 brew "zsh"
 # Service to open URLs
-brew "caarlos0/tap/xdg-open-svc"
 # Browse SSH hosts, manage keys, and connect from the terminal
 brew "ellipse-software/tap/bast", trusted: true
 # The official command line interface for managing LaunchDarkly feature flags.
