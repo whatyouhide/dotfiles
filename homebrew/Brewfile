@@ -1,4 +1,5 @@
 tap "charmbracelet/tap", trusted: true
+tap "dashbitco/tap"
 tap "ellipse-software/tap", trusted: { formulae: ["bast-nightly"] }
 tap "github/gh", trusted: true
 tap "gromgit/fuse", trusted: true
@@ -11,7 +12,8 @@ tap "mongodb/brew", trusted: true
 tap "mutagen-io/mutagen", trusted: true
 tap "nikitabobko/tap", trusted: { casks: ["aerospace"] }
 tap "oven-sh/bun", trusted: true
-tap "productdevbook/tap", trusted: true
+tap "rednafi/rexdiff", "https://github.com/rednafi/rexdiff", trusted: true
+tap "saragordic/tap", trusted: true
 tap "schpet/tap"
 tap "supabase/tap", trusted: true
 tap "supercmdlabs/supercmd", trusted: { casks: ["supercmd"] }
@@ -31,8 +33,6 @@ brew "ansible-lint"
 brew "antigen"
 # Vector graphics library with cross-device output support
 brew "cairo"
-# C/C++ and Java libraries for Unicode and globalization
-brew "icu4c@76"
 # TIFF library and utilities
 brew "libtiff"
 # Development kit for the Java programming language
@@ -61,8 +61,6 @@ brew "aws-shell"
 brew "awscli"
 # Programmable completion for Bash 3.2
 brew "bash-completion"
-# C library implementing the SSH2 protocol
-brew "libssh2"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
@@ -81,6 +79,8 @@ brew "cmctl"
 brew "colordiff"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
+# C library implementing the SSH2 protocol
+brew "libssh2"
 # Get a file from an HTTP, HTTPS or FTP server
 brew "curl"
 # USB programmer
@@ -145,12 +145,16 @@ brew "gum"
 brew "gzip"
 # Kubernetes package manager
 brew "helm"
+# Agent multiplexer that lives in your terminal
+brew "herdr"
 # Improved top (interactive process viewer)
 brew "htop"
 # Curl statistics made simple
 brew "httpstat"
 # Configurable static site generator
 brew "hugo"
+# C/C++ and Java libraries for Unicode and globalization
+brew "icu4c@76"
 # ISO/IEC 23008-12:2017 HEIF file format decoder and encoder
 brew "libheif"
 # Tools and libraries to manipulate images in select formats
@@ -259,7 +263,6 @@ brew "zig@0.14"
 brew "zola"
 # UNIX shell (command interpreter)
 brew "zsh"
-# Service to open URLs
 # Browse SSH hosts, manage keys, and connect from the terminal
 brew "ellipse-software/tap/bast", trusted: true
 # The official command line interface for managing LaunchDarkly feature flags.
@@ -289,6 +292,10 @@ cask "1password"
 cask "1password-cli"
 # View, print, and comment on PDF documents
 cask "adobe-acrobat-reader"
+# Agent orchestration platform
+cask "antigravity"
+# Terminal interface for Antigravity agents
+cask "antigravity-cli"
 # 3D model slicing software for 3D printers, maintained by Bambu Lab
 cask "bambu-studio"
 # Display management tool
@@ -297,16 +304,14 @@ cask "betterdisplay"
 cask "cardhop"
 # OpenAI's official ChatGPT desktop app
 cask "chatgpt"
+# Locally synced, keyboard-first app for GitHub pull requests
+cask "dashbitco/tap/chonk", trusted: true
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
-# Menu bar app for tracking agentic coding limits and usage
-cask "codexbar"
 # Allows switching between application windows
 cask "contexts"
-# Write, edit, and chat about your code with AI
-cask "cursor"
 # Voice and text chat software
 cask "discord"
 # App to build and share containerised applications and microservices
@@ -315,8 +320,6 @@ cask "docker-desktop"
 cask "fantastical"
 # Collaborative team software
 cask "figma"
-# Terminal emulator that uses platform-native UI and GPU acceleration
-cask "ghostty"
 # Desktop client for GitHub repositories
 cask "github"
 # Web browser
@@ -325,6 +328,8 @@ cask "google-chrome"
 cask "granola"
 # AI teammates that work across your apps and tools
 cask "grok-bot"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
 # Desktop app for terminals and coding agents
 cask "herdr-app"
 # Testing client for REST, GraphQL, and HTTP APIs
@@ -339,22 +344,30 @@ cask "loom"
 cask "notion"
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
-# Menu bar app to find and kill processes running on open ports
-cask "productdevbook/tap/portkiller"
 # Control your tools with a few keystrokes
 cask "raycast"
+# Desktop calendar
+cask "rencal"
+# Review the changes of a coding agent in Rex
+cask "rednafi/rexdiff/rexdiff"
 # Collection of apps available by subscription
 cask "setapp"
 # Music streaming service
 cask "spotify"
+# Minimal GUI for AI code agents
+cask "t3-code"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
 # Messaging app with a focus on speed and security
 cask "telegram"
+# JDK from the Eclipse Foundation (Adoptium)
+cask "temurin@21"
 # Pluggable Terraform linter
 cask "terraform-linters/tap/tflint", trusted: true
 # To-do list
 cask "todoist-app"
+# Open-source code editor
+cask "visual-studio-code"
 # Native desktop client for WhatsApp
 cask "whatsapp"
 # Install and switch between multiple versions of Xcode
@@ -366,6 +379,7 @@ cask "zoom"
 # Collect, organise, cite, and share research sources
 cask "zotero"
 mas "Actions For Obsidian", id: 1659667937
+mas "AudioOrder", id: 6797151590
 mas "BrightIntosh", id: 6452471855
 mas "Flighty", id: 1358823008
 mas "GoodLinks", id: 1474335294
